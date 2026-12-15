@@ -7,6 +7,7 @@
 import json
 import os
 import html
+import re
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 CONTENT = os.path.join(BASE, "content")
@@ -63,6 +64,44 @@ def cat_slug(c):
 
 def tag_slug(t):
     return TAG_SLUG.get(t, "tag-" + str(abs(hash(t)) % 10000))
+
+def faq_schema(body):
+    """从正文 .faq 区块解析问答对，生成 FAQPage 结构化数据。"""
+    m = re.search(r'<div class="faq">(.*?)</div>', body, re.S)
+    if not m:
+        return ""
+    pairs = re.findall(r'<h3>(.*?)</h3>\s*<p>(.*?)</p>', m.group(1), re.S)
+    entities = []
+    for q, a in pairs:
+        q_txt = re.sub(r'<.*?>', '', q).strip()
+        a_txt = re.sub(r'<.*?>', '', a).strip()
+        if q_txt and a_txt:
+            entities.append({"@type": "Question", "name": q_txt,
+                             "acceptedAnswer": {"@type": "Answer", "text": a_txt}})
+    if not entities:
+        return ""
+    data = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": entities}
+    return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
+
+def crumbs_schema(crumbs):
+    """crumbs: [(名称, 站内相对路径 或 None)]，生成 BreadcrumbList 结构化数据。"""
+    items = []
+    for i, (label, url) in enumerate(crumbs, start=1):
+        node = {"@type": "ListItem", "position": i, "name": label}
+        if url:
+            node["item"] = f"{DOMAIN}/{url}"
+        items.append(node)
+    data = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": items}
+    return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False)
+
+def breadcrumb_html(crumbs, base=""):
+    parts = []
+    for label, url in crumbs:
+        if url:
+            parts.append(f'<a href="{base}{url}">{esc(label)}</a>')
+        else:
+            parts.append(f'<span class="current">{esc(label)}</span>')
+    return '<nav class="breadcrumb" aria-label="面包屑">' + '<span class="sep">/</span>'.join(parts) + "</nav>"
 
 # 收集分类与标签
 cats, tags = [], []
@@ -173,8 +212,11 @@ def build_index():
 def build_article(p):
     body = read_body(p)
     canonical = f"{DOMAIN}/articles/{p['slug']}.html"
-    jsonld = f"""<script type="application/ld+json">
-{{"@context":"https://schema.org","@type":"Article","headline":"{esc(p['title'])}","description":"{esc(p['summary'])}","datePublished":"{esc(p['date'])}","author":{{"@type":"Organization","name":"{esc(AUTHOR)}"}},"url":"{canonical}"}}</script>"""
+    cslug = cat_slug(p["category"])
+    article_jsonld = f"""<script type="application/ld+json">
+    {{"@context":"https://schema.org","@type":"Article","headline":"{esc(p['title'])}","description":"{esc(p['summary'])}","datePublished":"{esc(p['date'])}","dateModified":"{esc(p['date'])}","author":{{"@type":"Organization","name":"{esc(AUTHOR)}"}},"url":"{canonical}"}}</script>"""
+    crumbs = [("首页", "index.html"), (p["category"], f"categories/{cslug}.html"), (p["title"], None)]
+    jsonld = article_jsonld + faq_schema(body) + crumbs_schema(crumbs)
     related = [x for x in posts if x["slug"] != p["slug"]][:3]
     rel = "".join(f'<a href="{esc(x["slug"])}.html">{esc(x["title"])}</a>' for x in related)
     page = head(p["title"], p["meta"]["description"], p["meta"]["keywords"], canonical, jsonld, base="../")
@@ -183,6 +225,7 @@ def build_article(p):
 <div class="container"><div class="layout">
 <main>
 <article class="article">
+{breadcrumb_html(crumbs, base="../")}
 <span class="cat">{esc(p['category'])}</span>
 <h1>{esc(p['title'])}</h1>
 <div class="meta">{esc(p['date'])} · {esc(AUTHOR)}</div>
@@ -203,11 +246,13 @@ def build_term(term, kind, items):
     cards = "".join(card_html(p, base="../") for p in items)
     slug = cat_slug(term) if kind == "categories" else tag_slug(term)
     canonical = f"{DOMAIN}/{kind}/{slug}.html"
-    page = head(f"{term} - {SITE_NAME}", f"{term}相关文章：{SITE_DESC}", term, canonical, base="../")
+    crumbs = [("首页", "index.html"), (term, None)]
+    schema = crumbs_schema(crumbs)
+    page = head(f"{term} - {SITE_NAME}", f"{term}相关文章：{SITE_DESC}", term, canonical, schema, base="../")
     page += f"""<body>
 <header class="site-header"><div class="container"><div class="brand">高省<span>邀请码</span> {esc(INVITE)}</div>{nav_html("../")}</div></header>
 <div class="container"><div class="layout">
-<main><div class="post-list">{cards}</div></main>
+<main>{breadcrumb_html(crumbs, base="../")}<div class="post-list">{cards}</div></main>
 {side_box(base="../")}
 </div></div>
 {footer_html(base="../")}

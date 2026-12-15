@@ -140,6 +140,20 @@ a:hover { text-decoration: underline; }
   padding: 5px 12px;
 }
 
+/* ===== 面包屑 ===== */
+.breadcrumb {
+  font-size: 13px;
+  color: #9a9a9a;
+  margin-bottom: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.breadcrumb a { color: var(--text-soft); }
+.breadcrumb .sep { color: #cfcfcf; }
+.breadcrumb .current { color: #9a9a9a; }
+
 /* ===== 详情页 ===== */
 .article {
   background: var(--card);
