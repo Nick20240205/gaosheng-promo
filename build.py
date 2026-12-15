@@ -1,0 +1,253 @@
+# -*- coding: utf-8 -*-
+"""
+高省静态博客构建脚本
+读取 content/posts.json 与 content/posts/*.html，生成 site/ 下的静态页面、sitemap.xml、robots.txt。
+运行：python3 build.py
+"""
+import json
+import os
+import html
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+CONTENT = os.path.join(BASE, "content")
+SITE = os.path.join(BASE, "site")
+
+with open(os.path.join(CONTENT, "posts.json"), encoding="utf-8") as f:
+    data = json.load(f)
+
+site = data["site"]
+posts = sorted(data["posts"], key=lambda p: p["date"], reverse=True)
+DOMAIN = site["domain"].rstrip("/")
+INVITE = site["invite_code"]
+AUTHOR = site["author"]
+SITE_NAME = site["name"]
+SITE_DESC = site["description"]
+
+# 分类与标签的英文 slug 映射（新增分类/标签时在此补充）
+CAT_SLUG = {
+    "平台介绍": "intro",
+    "注册教程": "guide",
+    "收益逻辑": "money",
+    "等级制度": "level",
+    "选购参考": "choice",
+}
+TAG_SLUG = {
+    "高省": "gaosheng",
+    "返利APP": "rebate-app",
+    "靠谱吗": "reliable",
+    "入门介绍": "intro",
+    "高省邀请码": "invite-code",
+    "208888": "208888",
+    "注册教程": "signup-guide",
+    "新人权益": "newbie-benefit",
+    "高省怎么赚钱": "earn-money",
+    "返利佣金": "commission",
+    "自用省钱": "save-money",
+    "分享收益": "share-income",
+    "高省等级": "level",
+    "团长": "leader",
+    "运营商": "operator",
+    "高级运营商": "senior-operator",
+    "晋升": "promotion",
+    "返利APP选择": "choose-app",
+    "适合人群": "who-for",
+    "副业": "side-hustle",
+    "对照": "comparison",
+}
+
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+def cat_slug(c):
+    return CAT_SLUG.get(c, "cat-" + str(abs(hash(c)) % 10000))
+
+def tag_slug(t):
+    return TAG_SLUG.get(t, "tag-" + str(abs(hash(t)) % 10000))
+
+# 收集分类与标签
+cats, tags = [], []
+for p in posts:
+    if p["category"] not in cats:
+        cats.append(p["category"])
+    for t in p["tags"]:
+        if t not in tags:
+            tags.append(t)
+
+def read_body(post):
+    with open(os.path.join(CONTENT, post["body_file"]), encoding="utf-8") as f:
+        return f.read()
+
+def nav_html(base=""):
+    links = [f'<a href="{base}index.html">首页</a>']
+    for c in cats:
+        links.append(f'<a href="{base}categories/{cat_slug(c)}.html">{esc(c)}</a>')
+    return '<nav class="nav">' + "".join(links) + "</nav>"
+
+def head(title, description, keywords, canonical, jsonld="", base=""):
+    return f"""<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<meta name="keywords" content="{esc(keywords)}">
+<link rel="canonical" href="{canonical}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:url" content="{canonical}">
+<link rel="stylesheet" href="{base}assets/css/style.css">
+{jsonld}
+</head>
+"""
+
+def footer_html(base=""):
+    cat_links = "".join(f'<a href="{base}categories/{cat_slug(c)}.html">{esc(c)}</a>' for c in cats)
+    tag_links = "".join(f'<a href="{base}tags/{tag_slug(t)}.html">#{esc(t)}</a>' for t in tags)
+    return f"""<footer class="site-footer">
+<div class="container">
+<h4>网站地图</h4>
+<div class="footer-map">
+<a href="{base}index.html">首页</a>
+{cat_links}
+</div>
+<div class="footer-map">{tag_links}</div>
+<p class="copyright">{esc(site['footer'])} 本站内容为信息参考，不构成收入承诺。</p>
+</div>
+</footer>"""
+
+def banner_html():
+    return f"""<section class="banner">
+<div class="container">
+<h1>{esc(SITE_NAME)}</h1>
+<p>集中查看主流电商与生活服务的优惠券、返利信息与活动权益，自用省钱，分享参考。</p>
+<div class="invite-line">
+<span class="invite-code">{esc(INVITE)}</span>
+<span class="invite-note">官方邀请码 · 注册时填写 · 权益以 APP 内展示为准</span>
+</div>
+</div>
+</section>"""
+
+def side_box(base=""):
+    top = posts[:5]
+    rec = "".join(
+        f'<li><a href="{base}articles/{esc(p["slug"])}.html">{esc(p["title"])}</a></li>'
+        for p in top
+    )
+    tag_cloud = "".join(f'<a href="{base}tags/{tag_slug(t)}.html">#{esc(t)}</a>' for t in tags)
+    return f"""<aside>
+<div class="side-box"><h3>推荐文章</h3><ol>{rec}</ol></div>
+<div class="side-box"><h3>精选标签</h3><div class="tag-cloud">{tag_cloud}</div></div>
+</aside>"""
+
+def card_html(p, base=""):
+    tag_html = "".join(f'<a href="{base}tags/{tag_slug(t)}.html">#{esc(t)}</a>' for t in p["tags"])
+    return f"""<article class="post-card">
+<span class="cat">{esc(p['category'])}</span>
+<h2><a href="{base}articles/{esc(p['slug'])}.html">{esc(p['title'])}</a></h2>
+<p class="summary">{esc(p['summary'])}</p>
+<div class="meta">发布日期：{esc(p['date'])} · 作者：{esc(AUTHOR)}</div>
+<div class="tags">{tag_html}</div>
+</article>"""
+
+# ---------- 首页 ----------
+def build_index():
+    cards = "".join(card_html(p) for p in posts)
+    jsonld = f"""<script type="application/ld+json">
+{{"@context":"https://schema.org","@type":"Organization","name":"{esc(SITE_NAME)}","description":"{esc(SITE_DESC)}"}}</script>"""
+    page = head(SITE_NAME, SITE_DESC, "高省邀请码208888,高省APP,返利,省钱攻略", f"{DOMAIN}/index.html", jsonld)
+    page += f"""<body>
+<header class="site-header"><div class="container"><div class="brand">高省<span>邀请码</span> {esc(INVITE)}</div>{nav_html()}</div></header>
+{banner_html()}
+<div class="container"><div class="layout">
+<main><div class="post-list">{cards}</div></main>
+{side_box()}
+</div></div>
+{footer_html()}
+</body></html>"""
+    with open(os.path.join(SITE, "index.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+
+# ---------- 详情页 ----------
+def build_article(p):
+    body = read_body(p)
+    canonical = f"{DOMAIN}/articles/{p['slug']}.html"
+    jsonld = f"""<script type="application/ld+json">
+{{"@context":"https://schema.org","@type":"Article","headline":"{esc(p['title'])}","description":"{esc(p['summary'])}","datePublished":"{esc(p['date'])}","author":{{"@type":"Organization","name":"{esc(AUTHOR)}"}},"url":"{canonical}"}}</script>"""
+    related = [x for x in posts if x["slug"] != p["slug"]][:3]
+    rel = "".join(f'<a href="{esc(x["slug"])}.html">{esc(x["title"])}</a>' for x in related)
+    page = head(p["title"], p["meta"]["description"], p["meta"]["keywords"], canonical, jsonld, base="../")
+    page += f"""<body>
+<header class="site-header"><div class="container"><div class="brand">高省<span>邀请码</span> {esc(INVITE)}</div>{nav_html("../")}</div></header>
+<div class="container"><div class="layout">
+<main>
+<article class="article">
+<span class="cat">{esc(p['category'])}</span>
+<h1>{esc(p['title'])}</h1>
+<div class="meta">{esc(p['date'])} · {esc(AUTHOR)}</div>
+<div class="body">{body}</div>
+<div class="related"><h3>相关推荐</h3><div class="related-list">{rel}</div></div>
+</article>
+</main>
+{side_box(base="../")}
+</div></div>
+{footer_html(base="../")}
+</body></html>"""
+    os.makedirs(os.path.join(SITE, "articles"), exist_ok=True)
+    with open(os.path.join(SITE, "articles", f"{p['slug']}.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+
+# ---------- 分类页 / 标签页 ----------
+def build_term(term, kind, items):
+    cards = "".join(card_html(p, base="../") for p in items)
+    slug = cat_slug(term) if kind == "categories" else tag_slug(term)
+    canonical = f"{DOMAIN}/{kind}/{slug}.html"
+    page = head(f"{term} - {SITE_NAME}", f"{term}相关文章：{SITE_DESC}", term, canonical, base="../")
+    page += f"""<body>
+<header class="site-header"><div class="container"><div class="brand">高省<span>邀请码</span> {esc(INVITE)}</div>{nav_html("../")}</div></header>
+<div class="container"><div class="layout">
+<main><div class="post-list">{cards}</div></main>
+{side_box(base="../")}
+</div></div>
+{footer_html(base="../")}
+</body></html>"""
+    d = os.path.join(SITE, kind)
+    os.makedirs(d, exist_ok=True)
+    with open(os.path.join(d, f"{slug}.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+
+# ---------- sitemap / robots ----------
+def build_sitemap():
+    urls = [f"{DOMAIN}/index.html"]
+    for p in posts:
+        urls.append(f"{DOMAIN}/articles/{p['slug']}.html")
+    for c in cats:
+        urls.append(f"{DOMAIN}/categories/{cat_slug(c)}.html")
+    for t in tags:
+        urls.append(f"{DOMAIN}/tags/{tag_slug(t)}.html")
+    items = "".join(f"<url><loc>{u}</loc></url>" for u in urls)
+    sm = f"""<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{items}</urlset>"""
+    with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write(sm)
+    robots = f"""User-agent: *
+Allow: /
+Sitemap: {DOMAIN}/sitemap.xml
+"""
+    with open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write(robots)
+
+def main():
+    build_index()
+    for p in posts:
+        build_article(p)
+    for c in cats:
+        build_term(c, "categories", [p for p in posts if p["category"] == c])
+    for t in tags:
+        build_term(t, "tags", [p for p in posts if t in p["tags"]])
+    build_sitemap()
+    print(f"构建完成：{len(posts)} 篇文章，{len(cats)} 个分类，{len(tags)} 个标签。")
+
+if __name__ == "__main__":
+    main()
