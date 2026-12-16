@@ -54,6 +54,16 @@ TAG_SLUG = {
     "适合人群": "who-for",
     "副业": "side-hustle",
     "对照": "comparison",
+    "提现规则": "withdraw-rule",
+    "到账时间": "arrival-time",
+    "生活服务": "local-service",
+    "外卖返利": "food-delivery",
+    "打车返利": "ride-hailing",
+    "酒店返利": "hotel",
+    "下单流程": "order-flow",
+    "高省怎么用": "how-to-use",
+    "团队奖励": "team-reward",
+    "导购工具": "guide-tool",
 }
 
 def esc(s):
