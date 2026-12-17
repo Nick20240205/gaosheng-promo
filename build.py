@@ -64,6 +64,13 @@ TAG_SLUG = {
     "高省怎么用": "how-to-use",
     "团队奖励": "team-reward",
     "导购工具": "guide-tool",
+    "晋升条件": "promotion-conditions",
+    "有效用户": "active-user",
+    "新人起步": "newbie-start",
+    "收入对照": "income-comparison",
+    "上班族": "office-worker",
+    "宝妈": "mom",
+    "误区答疑": "misunderstanding",
 }
 
 def esc(s):
