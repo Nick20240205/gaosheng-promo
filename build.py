@@ -71,6 +71,9 @@ TAG_SLUG = {
     "上班族": "office-worker",
     "宝妈": "mom",
     "误区答疑": "misunderstanding",
+    "佣金口径": "commission-caliber",
+    "省钱技巧": "saving-tips",
+    "收益明细": "income-detail",
 }
 
 def esc(s):
