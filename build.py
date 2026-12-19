@@ -31,6 +31,7 @@ CAT_SLUG = {
     "收益逻辑": "money",
     "等级制度": "level",
     "选购参考": "choice",
+    "省钱攻略": "saving",
 }
 TAG_SLUG = {
     "高省": "gaosheng",
@@ -74,6 +75,14 @@ TAG_SLUG = {
     "佣金口径": "commission-caliber",
     "省钱技巧": "saving-tips",
     "收益明细": "income-detail",
+    "凑单满减": "coupon-stack",
+    "优惠叠加": "discount-stack",
+    "退款退货": "refund-return",
+    "话费充值": "phone-topup",
+    "固定开销": "fixed-cost",
+    "生鲜买菜": "fresh-grocery",
+    "大促省钱": "festival-savings",
+    "年货节": "new-year-festival",
 }
 
 def esc(s):
