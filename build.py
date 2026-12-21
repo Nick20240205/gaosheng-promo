@@ -83,6 +83,7 @@ TAG_SLUG = {
     "生鲜买菜": "fresh-grocery",
     "大促省钱": "festival-savings",
     "年货节": "new-year-festival",
+    "账号安全": "account-security",
 }
 
 def esc(s):
