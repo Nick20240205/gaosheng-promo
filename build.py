@@ -24,6 +24,7 @@ AUTHOR = site["author"]
 SITE_NAME = site["name"]
 SITE_DESC = site["description"]
 ANALYTICS = site.get("analytics", {})
+INDEXNOW_KEY = site.get("indexnow_key", "")
 
 # 分类与标签的英文 slug 映射（新增分类/标签时在此补充）
 CAT_SLUG = {
@@ -200,6 +201,12 @@ def related_posts(p, pool, n=3):
 def footer_html(base=""):
     cat_links = "".join(f'<a href="{base}categories/{cat_slug(c)}.html">{esc(c)}</a>' for c in cats)
     tag_links = "".join(f'<a href="{base}tags/{tag_slug(t)}.html">#{esc(t)}</a>' for t in tags)
+    stats = ""
+    if ANALYTICS.get("busuanzi", True):
+        stats = """<div class="site-stats">
+<span id="busuanzi_container_site_pv">本站总访问量 <span id="busuanzi_value_site_pv"></span> 次</span>
+<span id="busuanzi_container_site_uv">访客 <span id="busuanzi_value_site_uv"></span> 人</span>
+</div>"""
     return f"""<footer class="site-footer">
 <div class="container">
 <h4>网站地图</h4>
@@ -208,6 +215,7 @@ def footer_html(base=""):
 {cat_links}
 </div>
 <div class="footer-map">{tag_links}</div>
+{stats}
 <p class="copyright">{esc(site['footer'])} 本站内容为信息参考，不构成收入承诺。</p>
 </div>
 {analytics_html()}
@@ -277,6 +285,9 @@ def build_article(p):
     related = related_posts(p, posts, 3)
     rel = "".join(f'<a href="{esc(x["slug"])}.html">{esc(x["title"])}</a>' for x in related)
     page = head(p["title"], p["meta"]["description"], p["meta"]["keywords"], canonical, jsonld, base="../")
+    page_pv = ""
+    if ANALYTICS.get("busuanzi", True):
+        page_pv = ' <span id="busuanzi_container_page_pv">· 本文阅读 <span id="busuanzi_value_page_pv"></span> 次</span>'
     page += f"""<body>
 <header class="site-header"><div class="container"><div class="brand">高省<span>邀请码</span> {esc(INVITE)}</div>{nav_html("../")}</div></header>
 <div class="container"><div class="layout">
@@ -285,7 +296,7 @@ def build_article(p):
 {breadcrumb_html(crumbs, base="../")}
 <span class="cat">{esc(p['category'])}</span>
 <h1>{esc(p['title'])}</h1>
-<div class="meta">{esc(p['date'])} · {esc(AUTHOR)}</div>
+<div class="meta">{esc(p['date'])} · {esc(AUTHOR)}{page_pv}</div>
 <div class="body">{body}</div>
 <div class="related"><h3>相关推荐</h3><div class="related-list">{rel}</div></div>
 </article>
@@ -321,14 +332,18 @@ def build_term(term, kind, items):
 
 # ---------- sitemap / robots ----------
 def build_sitemap():
-    urls = [f"{DOMAIN}/index.html"]
+    latest = posts[0]["date"] if posts else ""
+    def entry(u, lastmod=latest):
+        lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
+        return f"<url><loc>{u}</loc>{lm}</url>"
+    urls = [entry(f"{DOMAIN}/index.html")]
     for p in posts:
-        urls.append(f"{DOMAIN}/articles/{p['slug']}.html")
+        urls.append(entry(f"{DOMAIN}/articles/{p['slug']}.html", p["date"]))
     for c in cats:
-        urls.append(f"{DOMAIN}/categories/{cat_slug(c)}.html")
+        urls.append(entry(f"{DOMAIN}/categories/{cat_slug(c)}.html"))
     for t in tags:
-        urls.append(f"{DOMAIN}/tags/{tag_slug(t)}.html")
-    items = "".join(f"<url><loc>{u}</loc></url>" for u in urls)
+        urls.append(entry(f"{DOMAIN}/tags/{tag_slug(t)}.html"))
+    items = "".join(urls)
     sm = f"""<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{items}</urlset>"""
     with open(os.path.join(SITE, "sitemap.xml"), "w", encoding="utf-8") as f:
@@ -339,6 +354,9 @@ Sitemap: {DOMAIN}/sitemap.xml
 """
     with open(os.path.join(SITE, "robots.txt"), "w", encoding="utf-8") as f:
         f.write(robots)
+    if INDEXNOW_KEY:
+        with open(os.path.join(SITE, f"{INDEXNOW_KEY}.txt"), "w", encoding="utf-8") as f:
+            f.write(INDEXNOW_KEY)
 
 def main():
     build_index()
