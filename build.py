@@ -23,6 +23,7 @@ INVITE = site["invite_code"]
 AUTHOR = site["author"]
 SITE_NAME = site["name"]
 SITE_DESC = site["description"]
+ANALYTICS = site.get("analytics", {})
 
 # 分类与标签的英文 slug 映射（新增分类/标签时在此补充）
 CAT_SLUG = {
@@ -171,6 +172,31 @@ def head(title, description, keywords, canonical, jsonld="", base=""):
 </head>
 """
 
+def analytics_html():
+    """按 site.analytics 配置输出访问统计脚本；未配置第三方 ID 时仅加载免登录计数兜底。"""
+    parts = []
+    if ANALYTICS.get("busuanzi", True):
+        parts.append('<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>')
+    hm = ANALYTICS.get("baidu_hm", "")
+    if hm:
+        parts.append(f'<script async src="https://hm.baidu.com/hm.js?{esc(hm)}"></script>')
+    wl = ANALYTICS.get("wlid", "")
+    if wl:
+        parts.append(f'<script async src="https://js.51.la/{esc(wl)}.js"></script>')
+    return "\n".join(parts)
+
+
+def related_posts(p, pool, n=3):
+    """主题化相关推荐：同分类优先，其次共享标签，组内按日期倒序。"""
+    others = [x for x in pool if x["slug"] != p["slug"]]
+    others.sort(key=lambda x: x["date"], reverse=True)
+    others.sort(key=lambda x: (
+        0 if x["category"] == p["category"] else 1,
+        -len(set(x["tags"]) & set(p["tags"])),
+    ))
+    return others[:n]
+
+
 def footer_html(base=""):
     cat_links = "".join(f'<a href="{base}categories/{cat_slug(c)}.html">{esc(c)}</a>' for c in cats)
     tag_links = "".join(f'<a href="{base}tags/{tag_slug(t)}.html">#{esc(t)}</a>' for t in tags)
@@ -184,6 +210,7 @@ def footer_html(base=""):
 <div class="footer-map">{tag_links}</div>
 <p class="copyright">{esc(site['footer'])} 本站内容为信息参考，不构成收入承诺。</p>
 </div>
+{analytics_html()}
 </footer>"""
 
 def banner_html():
@@ -247,7 +274,7 @@ def build_article(p):
     {{"@context":"https://schema.org","@type":"Article","headline":"{esc(p['title'])}","description":"{esc(p['summary'])}","datePublished":"{esc(p['date'])}","dateModified":"{esc(p['date'])}","author":{{"@type":"Organization","name":"{esc(AUTHOR)}"}},"url":"{canonical}"}}</script>"""
     crumbs = [("首页", "index.html"), (p["category"], f"categories/{cslug}.html"), (p["title"], None)]
     jsonld = article_jsonld + faq_schema(body) + crumbs_schema(crumbs)
-    related = [x for x in posts if x["slug"] != p["slug"]][:3]
+    related = related_posts(p, posts, 3)
     rel = "".join(f'<a href="{esc(x["slug"])}.html">{esc(x["title"])}</a>' for x in related)
     page = head(p["title"], p["meta"]["description"], p["meta"]["keywords"], canonical, jsonld, base="../")
     page += f"""<body>
