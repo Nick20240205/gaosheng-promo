@@ -920,6 +920,96 @@
    },
    "body_file": "posts/level-benefits-overview.html",
    "date": "2026-12-24"
+  },
+  {
+   "slug": "app-vs-coupon-mini-program",
+   "title": "返利APP和优惠券小程序有什么区别？常见返利工具形态怎么选",
+   "summary": "对照返利APP、优惠券小程序、公众号等常见返利信息载体的形态差异、使用门槛与适合人群，帮新手判断从哪种形态起步。",
+   "category": "选购参考",
+   "tags": [
+    "返利APP",
+    "导购工具",
+    "对照",
+    "优惠券小程序"
+   ],
+   "meta": {
+    "description": "返利APP与优惠券小程序、公众号等形态的差异对照：入口便捷度、功能完整度与适合人群参考，具体以官方页面公示为准。",
+    "keywords": "返利APP,优惠券小程序,导购工具形态,返利工具选择"
+   },
+   "body_file": "posts/app-vs-coupon-mini-program.html",
+   "date": "2026-12-25"
+  },
+  {
+   "slug": "side-project-self-checklist",
+   "title": "想做返利副业起步前，先核对自己哪几项条件？新人自评清单",
+   "summary": "从时间投入、分享意愿、圈子需求、学习节奏四个维度梳理返利副业起步前的自评项，说明条件不足时先自用更稳妥。",
+   "category": "选购参考",
+   "tags": [
+    "副业",
+    "适合人群",
+    "新人起步",
+    "高省等级"
+   ],
+   "meta": {
+    "description": "返利副业起步前自评清单：时间、意愿、圈子与学习节奏对照，条件不足可先自用，不预设晋升期限与收入。",
+    "keywords": "返利副业,起步条件,新人自评,适合人群"
+   },
+   "body_file": "posts/side-project-self-checklist.html",
+   "date": "2026-12-25"
+  },
+  {
+   "slug": "membership-vs-rebate-tool",
+   "title": "已有电商平台会员，还需要返利导购工具吗？会员权益与优惠返利对照",
+   "summary": "区分平台会员权益与导购返利的不同口径，说明两者可并行使用的情形与叠加前提，避免把优惠权益混为一谈。",
+   "category": "选购参考",
+   "tags": [
+    "返利APP",
+    "自用省钱",
+    "对照",
+    "平台会员"
+   ],
+   "meta": {
+    "description": "电商平台会员与返利导购工具权益对照：优惠来源、叠加前提与适用场景参考，能否叠加以商品页面规则为准。",
+    "keywords": "平台会员,返利工具,会员权益,自用省钱"
+   },
+   "body_file": "posts/membership-vs-rebate-tool.html",
+   "date": "2026-12-25"
+  },
+  {
+   "slug": "best-scenarios-for-rebate",
+   "title": "返利工具在哪些生活场景更划算？网购、外卖、打车与家庭囤货场景对照",
+   "summary": "梳理网购日用品、外卖打车、大促囤货、固定开销等高频场景的使用方式，说明返利优惠在哪些场景更容易体现价值。",
+   "category": "省钱攻略",
+   "tags": [
+    "生活服务",
+    "自用省钱",
+    "省钱技巧",
+    "外卖返利"
+   ],
+   "meta": {
+    "description": "返利工具适用生活场景对照：网购、外卖、打车、生鲜囤货与固定开销使用思路，可参与范围以 APP 内展示为准。",
+    "keywords": "返利场景,外卖返利,打车返利,自用省钱,省钱技巧"
+   },
+   "body_file": "posts/best-scenarios-for-rebate.html",
+   "date": "2026-12-25"
+  },
+  {
+   "slug": "level-time-investment-fit",
+   "title": "升到不同等级要投入多少时间精力？新人怎么匹配自己的起步节奏",
+   "summary": "按普通用户、团长、运营商等层级的经营侧重，说明时间精力投入的大致方向，帮助新人按自身条件选择节奏，不预设晋升期限。",
+   "category": "等级制度",
+   "tags": [
+    "高省等级",
+    "晋升",
+    "新人起步",
+    "上班族"
+   ],
+   "meta": {
+    "description": "高省各等级时间精力投入对照：普通用户、团长、运营商经营侧重与起步节奏参考，不预设晋升时间与收入。",
+    "keywords": "高省等级,晋升投入,时间精力,新人起步"
+   },
+   "body_file": "posts/level-time-investment-fit.html",
+   "date": "2026-12-25"
   }
  ]
 }

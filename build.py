@@ -88,6 +88,8 @@ TAG_SLUG = {
     "大促省钱": "festival-savings",
     "年货节": "new-year-festival",
     "账号安全": "account-security",
+    "优惠券小程序": "coupon-mini-program",
+    "平台会员": "platform-membership",
 }
 
 def esc(s):
