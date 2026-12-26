@@ -1,0 +1,7 @@
+日期 - slug - 标题 - 核心长尾词 - 需求验证结论 - 正文内链指向 - 内链回补来源
+2026-12-26 - fuel-charging-rebate - 加油、充电、停车能查优惠吗？出行开销的返利使用说明 - 加油有返利吗 - 候选1采用：前十为银行加油返现页3条、应用商店详情2条、返利平台软文1条、海外加油工具2条，无问答页且同类返利站未霸屏，站点可切入活动型优惠与核对步骤角度 - daily-life-rebate.html、rebate-vs-card-cashback.html、coverage-scope-entries.html - best-scenarios-for-rebate
+2026-12-26 - baby-care-savings - 奶粉、纸尿裤、湿巾怎么买更省？母婴用品比价与查券口径 - 母婴用品怎么买便宜 - 候选3采用：前十含优惠聚合站近期页（12-25）、返利平台软文（12-18）、母婴垂直APP2条、社交省钱贴1条，问答页缺失，同款同规格到手价口径类内容仍有机会进前两页 - coupon-stack-math.html、seasonal-restock-savings.html、income-detail-fields.html、fresh-grocery-savings.html - 无
+2026-12-26 - virtual-goods-rebate - 视频会员、游戏点卡能返利吗？虚拟商品与充值类订单说明 - 虚拟商品能返利吗 - 未单列候选：候选2放弃后从周六主线换虚拟充值角度，词面竞争低、以规则说明与风险提示为主 - categories-less-rebate.html、refund-rebate-rules.html、income-detail-fields.html、self-use-only-worth.html - fixed-cost-savings
+2026-12-26 - annual-savings-review - 高省一年能省多少钱？用一个月后怎么复盘省钱效果 - 高省一年能省多少钱 - 未单列候选：按周六主线延伸到省钱复盘，属问答型长尾，以区间估算与记录方法承接，规避承诺性表述 - self-use-savings-breakdown.html、missing-rebate-troubleshoot.html、expected-vs-final-rebate.html - 无
+2026-12-26 - rebate-vs-card-cashback - 返利APP、信用卡返现、银行立减金怎么选？三种省钱方式对照 - 返利APP和信用卡返现哪个划算 - 由候选1的SERP结构延伸采用：银行返现与立减金内容占据加油省钱类结果，说明对比型需求真实存在，站点以三种方式对照角度切入 - membership-vs-rebate-tool.html、commission-rate-compare.html、choose-platform.html、rebate-arrival.html - 无
+2026-12-26 - 候选2放弃 - 机票返利/订机票返现 - 前十被OTA次卡与返现争议报道及差旅返现APP占据，话题与必返类绝对化宣传高度绑定，易触碰合规红线，且高省机票覆盖范围须以官方为准，改写风险高，本轮不采用

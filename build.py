@@ -90,6 +90,10 @@ TAG_SLUG = {
     "账号安全": "account-security",
     "优惠券小程序": "coupon-mini-program",
     "平台会员": "platform-membership",
+    "加油返利": "fuel-rebate",
+    "母婴用品": "baby-care",
+    "虚拟商品": "virtual-goods",
+    "信用卡返现": "card-cashback",
 }
 
 def esc(s):
