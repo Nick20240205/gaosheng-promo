@@ -10,3 +10,4 @@
 2026-12-27 - family-account-rebate-faq - 用家人账号下单，返利算谁的？代下单与多账号使用答疑 - 用家人账号下单返利算谁的 - 候选3采用：前十含返利网帮助页1条、海外返现条款1条、论坛讨论1条、平台违规规则1条、风控文1条，同类返利站未霸屏，有真实提问痕迹，可切入入口归属与同人判定角度 - share-order-chain.html、account-login-switch-device.html、refund-rebate-rules.html - 无
 2026-12-27 - customer-service-channels - 高省订单、提现、账号问题找谁？客服渠道与问题分流答疑 - 高省客服在哪找 - 未单列候选：周日主线答疑复盘的相邻角度，站内尚无客服分流类内容，改写为三类问题三个入口加提问信息清单 - missing-rebate-troubleshoot.html、expected-vs-final-rebate.html、rebate-arrival.html、account-security-tips.html - 无
 2026-12-27 - coupon-invalid-faq - 领到的优惠券用不了、券后价反而更高？查券异常答疑 - 优惠券用不了怎么办 - 未单列候选：周六省钱场景与周日答疑的交叉角度，承接券失效四种情形与券后价基准问题，避免与凑单算法、返利少品类两篇重复 - coupon-stack-math.html、categories-less-rebate.html - 无
+（缺口备注：2026-12-21 至 2026-12-25 共 25 篇未登记核心长尾词／需求验证／内链，来源：2026-12-27 周复盘第二节；只记缺口，不回填推测内容）
