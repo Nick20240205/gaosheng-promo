@@ -94,6 +94,13 @@ TAG_SLUG = {
     "母婴用品": "baby-care",
     "虚拟商品": "virtual-goods",
     "信用卡返现": "card-cashback",
+    "个人所得税": "income-tax",
+    "答疑复盘": "faq-review",
+    "账号注销": "account-cancel",
+    "换绑手机号": "phone-rebind",
+    "订单归属": "order-attribution",
+    "客服渠道": "customer-service",
+    "优惠券异常": "coupon-issue",
 }
 
 def esc(s):
