@@ -101,6 +101,12 @@ TAG_SLUG = {
     "订单归属": "order-attribution",
     "客服渠道": "customer-service",
     "优惠券异常": "coupon-issue",
+    "费用说明": "cost-faq",
+    "官方渠道": "official-channel",
+    "电脑端": "pc-version",
+    "官方联盟": "official-union",
+    "返利机器人": "rebate-bot",
+    "提现异常": "withdraw-issue",
 }
 
 def esc(s):
