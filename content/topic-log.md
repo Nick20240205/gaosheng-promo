@@ -11,3 +11,8 @@
 2026-12-27 - customer-service-channels - 高省订单、提现、账号问题找谁？客服渠道与问题分流答疑 - 高省客服在哪找 - 未单列候选：周日主线答疑复盘的相邻角度，站内尚无客服分流类内容，改写为三类问题三个入口加提问信息清单 - missing-rebate-troubleshoot.html、expected-vs-final-rebate.html、rebate-arrival.html、account-security-tips.html - 无
 2026-12-27 - coupon-invalid-faq - 领到的优惠券用不了、券后价反而更高？查券异常答疑 - 优惠券用不了怎么办 - 未单列候选：周六省钱场景与周日答疑的交叉角度，承接券失效四种情形与券后价基准问题，避免与凑单算法、返利少品类两篇重复 - coupon-stack-math.html、categories-less-rebate.html - 无
 （缺口备注：2026-12-21 至 2026-12-25 共 25 篇未登记核心长尾词／需求验证／内链，来源：2026-12-27 周复盘第二节；只记缺口，不回填推测内容）
+2026-12-28 - is-it-free - 高省要收费吗？从下载注册到提现，哪些环节要花钱 - 高省收费吗 - 候选1采用：前十为应用商店详情3条（页面标注免费、提现零手续费）、导购软文2条（11-14／12-15，只讲邀请码与注册）、行业资讯1条，无问答页、无同类返利站霸屏，站点可切入“入口／使用／提现三层费用归属＋四步核实”角度 - how-it-works.html、rebate-arrival.html、official-download-channel.html - official-download-channel
+2026-12-28 - desktop-web-version - 高省有电脑版吗？网页版与电脑端使用的可行方式 - 高省有电脑版吗 - 候选2采用：前十为应用宝PC／Mac版说明1条、下载站“官方尚未出品电脑版”1条、应用商店详情4条，问答页缺失，同类返利站未霸屏；“网页版”与“官方未发布独立客户端”的分野没人写清，可切入 - official-download-channel.html、account-login-switch-device.html - 无
+2026-12-28 - vs-taobao-union - 高省和淘宝联盟有什么区别？官方推广联盟与导购APP怎么分工 - 高省和淘宝联盟有什么区别 - 候选3采用但收窄：前十为淘宝联盟服务协议1条、行业研报2条、行业研究2条、佣金实测类软文1条（含不可核比例，不引用），问答页缺失；弃“佣金谁更高”角度，改做角色／人群／结算口径三分野对照 - commission-rate-compare.html、choose-platform.html - 无
+2026-12-28 - rebate-bot-vs-app - 优惠券群、返利机器人和返利APP有什么区别？三种入口怎么选 - 返利机器人和返利APP区别 - 未单列候选：周一平台介绍主线的相邻角度（与优惠券小程序、卖货平台两篇错开），词面竞争低，以主体可查／订单可核／责任在谁三条判断标准承接 - guide-tool-regular-checklist.html、income-detail-fields.html、customer-service-channels.html - 无
+2026-12-28 - withdraw-failed-troubleshoot - 高省提现失败怎么办？提现被退回与审核不通过的排查顺序 - 高省提现失败怎么办 - 未单列候选：周日答疑与周三收益逻辑的交叉角度，与到账周期、提现个税两篇错开，做“四类提示→四步核对→找客服三件信息”结构 - income-detail-fields.html、rebate-arrival.html、customer-service-channels.html - rebate-arrival
