@@ -107,6 +107,12 @@ TAG_SLUG = {
     "官方联盟": "official-union",
     "返利机器人": "rebate-bot",
     "提现异常": "withdraw-issue",
+    "实名认证": "real-name",
+    "年龄限制": "age-limit",
+    "监护人": "guardian",
+    "第三方登录": "third-party-login",
+    "老牌返利站": "legacy-rebate",
+    "官方合作": "official-cooperation",
 }
 
 def esc(s):

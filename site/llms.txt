@@ -12,14 +12,30 @@
 
 ## 核心入口
 - [首页](https://nick20240205.github.io/gaosheng-promo/index.html)：全部文章总览
+- [注册教程](https://nick20240205.github.io/gaosheng-promo/categories/guide.html)：注册教程分类下全部文章
 - [平台介绍](https://nick20240205.github.io/gaosheng-promo/categories/intro.html)：平台介绍分类下全部文章
 - [收益逻辑](https://nick20240205.github.io/gaosheng-promo/categories/money.html)：收益逻辑分类下全部文章
-- [注册教程](https://nick20240205.github.io/gaosheng-promo/categories/guide.html)：注册教程分类下全部文章
 - [省钱攻略](https://nick20240205.github.io/gaosheng-promo/categories/saving.html)：省钱攻略分类下全部文章
 - [选购参考](https://nick20240205.github.io/gaosheng-promo/categories/choice.html)：选购参考分类下全部文章
 - [等级制度](https://nick20240205.github.io/gaosheng-promo/categories/level.html)：等级制度分类下全部文章
 
+## 注册教程
+- [高省要实名认证吗？注册、下单与提现环节的实名要求](https://nick20240205.github.io/gaosheng-promo/articles/real-name-verification.html)：注册只需手机号加验证码，一般不强制交实名材料；实名多出现在提现、佣金结算等资金环节，且要求收款账户与账号身份一致。哪些环节要实名、需哪些材料，以 APP 内提示为准。
+- [高省未成年可以注册吗？年龄门槛、监护人同意与推广边界](https://nick20240205.github.io/gaosheng-promo/articles/age-limit-register.html)：能否注册取决于应用商店标注的年龄门槛与 APP 内规则，各渠道标注并不统一（有 13+，也有年满 16 周岁的写法）。未成年人在监护人知情同意下可用于家庭自用省钱，不建议以本人身份参与分享推广与佣金结算。
+- [高省可以用微信授权登录吗？第三方登录与手机号绑定的区别](https://nick20240205.github.io/gaosheng-promo/articles/wechat-login-guide.html)：部分版本提供微信等第三方授权登录，授权只省去输验证码这一步，账号仍需绑定手机号。账号归属、换设备找回与邀请关系都以绑定手机号为准，换微信不影响已有订单与收益。
+- [高省账号注销后，等级和收益会怎样？账号生命周期答疑](https://nick20240205.github.io/gaosheng-promo/articles/account-cancel-impact.html)：高省账号注销不可逆：可用余额、待结算收益、未完成订单与推广关系都要先处理；注销后重新注册一般视为新账号，等级与推广关系不恢复，换手机号则应优先换绑。
+- [高省APP从哪里下载？官方下载渠道与安装版本核对说明](https://nick20240205.github.io/gaosheng-promo/articles/official-download-channel.html)：梳理高省APP的官方下载入口、安装前核对项、需要谨慎对待的第三方安装方式，以及安装后确认版本正常的方法，帮助新手在注册前把好渠道关。
+- [高省邀请码在哪个页面填？绑定入口与填写成功确认方法](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-entry-check.html)：按注册流程梳理邀请码的填写位置、注册后补填入口、提交前核对项，以及确认绑定成功的查看方法，并区分填错、漏填等常见情况。
+- [高省注册完成后先做什么？新账号初始设置与首单准备清单](https://nick20240205.github.io/gaosheng-promo/articles/new-account-setup-checklist.html)：梳理注册后建议先查看的规则与权益说明、基础偏好设置、常用入口熟悉方式，以及首单前的核对清单，帮助新账号稳妥起步。
+- [高省换手机登录怎么办？账号归属与多设备登录说明](https://nick20240205.github.io/gaosheng-promo/articles/account-login-switch-device.html)：梳理同一账号多设备登录的通用规则、换设备后的登录流程，以及账号归属与邀请码绑定的关系，说明登录异常时的处理顺序。
+- [高省注册收不到验证码、提示邀请码无效怎么办？注册环节自查步骤](https://nick20240205.github.io/gaosheng-promo/articles/register-troubleshoot.html)：按验证码收不到、邀请码提示无效、注册提交卡住等常见场景梳理自查步骤，说明常见原因、排查顺序，以及需要官方核实的情况。
+- [高省邀请码要不要填？填错怎么办？注册常见疑问复盘](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-faq-review.html)：围绕邀请码是否必填、填错能否修改、不同邀请码差别、新人权益在哪里查看等问题，梳理注册环节常见疑问与核实方式。
+- [新手第一次用高省怎么操作？从查券到下单结算步骤](https://nick20240205.github.io/gaosheng-promo/articles/first-use-guide.html)：本文按使用顺序梳理新手从官方下载登录、搜索或粘贴商品、跳转下单、确认收货结算到考虑分享的完整步骤，以及容易忽略的细节。
+- [高省邀请码208888怎么填？注册下载流程与新人权益说明](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-guide.html)：本站邀请码208888。本文从官方渠道下载、手机号验证、填写邀请码到激活账号，一步步讲清高省注册流程，以及注册时容易踩的坑。
+
 ## 平台介绍
+- [高省和返利网这类老牌返利站有什么区别？形态与选择维度对照](https://nick20240205.github.io/gaosheng-promo/articles/vs-rebate-network.html)：老牌返利站起于电脑购物时代，以网站加返利、比价为主；高省是移动端导购应用，把电商与生活服务入口收在一个 APP 里。入口位置、覆盖范围与结算口径不同，怎么选看使用场景。
+- [高省和电商平台是官方合作吗？合作关系与下单链路说明](https://nick20240205.github.io/gaosheng-promo/articles/official-cooperation.html)：高省是第三方导购应用，与电商平台是推广合作关系，既不是平台自营，也不是品牌官方店。商品、支付、发货与售后都在原平台完成，导购端只接优惠信息与返利入口。
 - [高省要收费吗？从下载注册到提现，哪些环节要花钱](https://nick20240205.github.io/gaosheng-promo/articles/is-it-free.html)：下载、注册、查券与查看返利记录不收费，平台靠商家推广佣金运转；提现门槛、手续费与到账渠道以 APP 内公示为准。凡要求先交钱才能开通权限、付费买等级的说法，都应先按官方渠道核实。
 - [高省有电脑版吗？网页版与电脑端使用的可行方式](https://nick20240205.github.io/gaosheng-promo/articles/desktop-web-version.html)：高省以手机 APP 为主要形态，官方未单独提供电脑客户端或独立网页版。电脑上通常通过应用商店电脑版或安卓模拟器运行手机版，属第三方方式，账号安全需自行核对，下单仍回官方平台。
 - [高省和淘宝联盟有什么区别？官方推广联盟与导购APP怎么分工](https://nick20240205.github.io/gaosheng-promo/articles/vs-taobao-union.html)：淘宝联盟面向有推广渠道的推广者，是官方推广后台；高省面向普通消费者，把可得的推广佣金以返利形式给到下单用户。两者账号体系、结算口径与门槛不同，普通用户日常购物用导购工具更省事。
@@ -50,17 +66,6 @@
 - [返利一般多久到账？高省结算周期与提现规则参考](https://nick20240205.github.io/gaosheng-promo/articles/rebate-arrival.html)：返利不是下单就到账，需要经过确认收货和平台结算。本文梳理返利到账的常见环节、提现条件、影响到账快慢的情况，并说明规则以 APP 内公示为准。
 - [分享收益怎么算？高省团队奖励与等级激励的基本逻辑](https://nick20240205.github.io/gaosheng-promo/articles/team-income-logic.html)：本文梳理分享奖励如何形成、团队奖励与个人等级的关系、影响收益的主要因素和稳妥做法，说明团队奖励基于有效订单而非单纯人头，不构成收入承诺。
 - [高省怎么赚钱？返利佣金从哪来，自用省钱与分享收益逻辑](https://nick20240205.github.io/gaosheng-promo/articles/how-it-works.html)：返利的源头是商家的推广佣金。本文讲清高省自用省钱和分享收益的产生逻辑、收益由哪些因素决定，以及为什么说它是轻资产方式。
-
-## 注册教程
-- [高省账号注销后，等级和收益会怎样？账号生命周期答疑](https://nick20240205.github.io/gaosheng-promo/articles/account-cancel-impact.html)：高省账号注销不可逆：可用余额、待结算收益、未完成订单与推广关系都要先处理；注销后重新注册一般视为新账号，等级与推广关系不恢复，换手机号则应优先换绑。
-- [高省APP从哪里下载？官方下载渠道与安装版本核对说明](https://nick20240205.github.io/gaosheng-promo/articles/official-download-channel.html)：梳理高省APP的官方下载入口、安装前核对项、需要谨慎对待的第三方安装方式，以及安装后确认版本正常的方法，帮助新手在注册前把好渠道关。
-- [高省邀请码在哪个页面填？绑定入口与填写成功确认方法](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-entry-check.html)：按注册流程梳理邀请码的填写位置、注册后补填入口、提交前核对项，以及确认绑定成功的查看方法，并区分填错、漏填等常见情况。
-- [高省注册完成后先做什么？新账号初始设置与首单准备清单](https://nick20240205.github.io/gaosheng-promo/articles/new-account-setup-checklist.html)：梳理注册后建议先查看的规则与权益说明、基础偏好设置、常用入口熟悉方式，以及首单前的核对清单，帮助新账号稳妥起步。
-- [高省换手机登录怎么办？账号归属与多设备登录说明](https://nick20240205.github.io/gaosheng-promo/articles/account-login-switch-device.html)：梳理同一账号多设备登录的通用规则、换设备后的登录流程，以及账号归属与邀请码绑定的关系，说明登录异常时的处理顺序。
-- [高省注册收不到验证码、提示邀请码无效怎么办？注册环节自查步骤](https://nick20240205.github.io/gaosheng-promo/articles/register-troubleshoot.html)：按验证码收不到、邀请码提示无效、注册提交卡住等常见场景梳理自查步骤，说明常见原因、排查顺序，以及需要官方核实的情况。
-- [高省邀请码要不要填？填错怎么办？注册常见疑问复盘](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-faq-review.html)：围绕邀请码是否必填、填错能否修改、不同邀请码差别、新人权益在哪里查看等问题，梳理注册环节常见疑问与核实方式。
-- [新手第一次用高省怎么操作？从查券到下单结算步骤](https://nick20240205.github.io/gaosheng-promo/articles/first-use-guide.html)：本文按使用顺序梳理新手从官方下载登录、搜索或粘贴商品、跳转下单、确认收货结算到考虑分享的完整步骤，以及容易忽略的细节。
-- [高省邀请码208888怎么填？注册下载流程与新人权益说明](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-guide.html)：本站邀请码208888。本文从官方渠道下载、手机号验证、填写邀请码到激活账号，一步步讲清高省注册流程，以及注册时容易踩的坑。
 
 ## 省钱攻略
 - [领到的优惠券用不了、券后价反而更高？查券异常答疑](https://nick20240205.github.io/gaosheng-promo/articles/coupon-invalid-faq.html)：券失效多因过期、门槛不符、活动互斥或链路断；券后价更高常是比较基准不同，把划线价当成原价。先看商品页规则，再算真实到手价。
