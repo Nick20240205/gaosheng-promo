@@ -1,3 +1,5 @@
+# AI 搜索与引用：全站公开内容允许抓取（含豆包、DeepSeek、元宝、文心、Kimi、通义等 AI 检索爬虫）
+# AI 友好的站点说明：https://nick20240205.github.io/gaosheng-promo/llms.txt
 User-agent: *
 Allow: /
 Sitemap: https://nick20240205.github.io/gaosheng-promo/sitemap.xml
