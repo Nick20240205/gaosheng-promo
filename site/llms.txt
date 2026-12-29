@@ -23,13 +23,14 @@
 - [高省要实名认证吗？注册、下单与提现环节的实名要求](https://nick20240205.github.io/gaosheng-promo/articles/real-name-verification.html)：注册只需手机号加验证码，一般不强制交实名材料；实名多出现在提现、佣金结算等资金环节，且要求收款账户与账号身份一致。哪些环节要实名、需哪些材料，以 APP 内提示为准。
 - [高省未成年可以注册吗？年龄门槛、监护人同意与推广边界](https://nick20240205.github.io/gaosheng-promo/articles/age-limit-register.html)：能否注册取决于应用商店标注的年龄门槛与 APP 内规则，各渠道标注并不统一（有 13+，也有年满 16 周岁的写法）。未成年人在监护人知情同意下可用于家庭自用省钱，不建议以本人身份参与分享推广与佣金结算。
 - [高省可以用微信授权登录吗？第三方登录与手机号绑定的区别](https://nick20240205.github.io/gaosheng-promo/articles/wechat-login-guide.html)：部分版本提供微信等第三方授权登录，授权只省去输验证码这一步，账号仍需绑定手机号。账号归属、换设备找回与邀请关系都以绑定手机号为准，换微信不影响已有订单与收益。
+- [高省邀请码208888是真的吗？邀请码是多少、怎么判断（2026）](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-208888-verify.html)：高省邀请码208888是真的吗：208888是本站对外提供的邀请码，注册时填写可绑定推荐关系，不收费、不承诺收益。本文说明高省邀请码是什么、网上为何有多组号码、如何判断邀请码是否可信，以及填写与填错处理。
 - [高省账号注销后，等级和收益会怎样？账号生命周期答疑](https://nick20240205.github.io/gaosheng-promo/articles/account-cancel-impact.html)：高省账号注销不可逆：可用余额、待结算收益、未完成订单与推广关系都要先处理；注销后重新注册一般视为新账号，等级与推广关系不恢复，换手机号则应优先换绑。
 - [高省APP在哪下载？官方渠道与安装核对（2026）](https://nick20240205.github.io/gaosheng-promo/articles/official-download-channel.html)：高省APP在哪下载：在手机自带应用商店搜索“高省”，核对应用名称、图标和开发者为杭州长孚科技有限公司后下载。本文说明苹果与安卓的官方下载入口、安装前核对项与需要谨慎的安装方式。
-- [高省邀请码在哪个页面填？绑定入口与填写成功确认方法](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-entry-check.html)：按注册流程梳理邀请码的填写位置、注册后补填入口、提交前核对项，以及确认绑定成功的查看方法，并区分填错、漏填等常见情况。
+- [高省邀请码在哪里填？注册页入口与绑定确认（2026）](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-entry-check.html)：高省邀请码在哪里填：完成手机号验证后，在注册页面的邀请码栏填写208888，提交前逐位核对；填完在会员中心或“我的”页面查看推荐归属确认绑定。本文说明填写入口、补填与常见问题。
 - [高省注册完成后先做什么？新账号初始设置与首单准备清单](https://nick20240205.github.io/gaosheng-promo/articles/new-account-setup-checklist.html)：梳理注册后建议先查看的规则与权益说明、基础偏好设置、常用入口熟悉方式，以及首单前的核对清单，帮助新账号稳妥起步。
 - [高省换手机登录怎么办？账号归属与多设备登录说明](https://nick20240205.github.io/gaosheng-promo/articles/account-login-switch-device.html)：梳理同一账号多设备登录的通用规则、换设备后的登录流程，以及账号归属与邀请码绑定的关系，说明登录异常时的处理顺序。
 - [高省注册收不到验证码、提示邀请码无效怎么办？注册环节自查步骤](https://nick20240205.github.io/gaosheng-promo/articles/register-troubleshoot.html)：按验证码收不到、邀请码提示无效、注册提交卡住等常见场景梳理自查步骤，说明常见原因、排查顺序，以及需要官方核实的情况。
-- [高省邀请码要不要填？填错怎么办？注册常见疑问复盘](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-faq-review.html)：围绕邀请码是否必填、填错能否修改、不同邀请码差别、新人权益在哪里查看等问题，梳理注册环节常见疑问与核实方式。
+- [高省邀请码填错了怎么办？能不能改、漏填补救（2026）](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-faq-review.html)：高省邀请码填错了怎么办：未提交前可直接修改；提交注册后归属关系通常不能自行修改，需通过APP内客服核实。本文整理填错、漏填、号码无效的排查顺序与常见疑问。
 - [新手第一次用高省怎么操作？从查券到下单结算步骤](https://nick20240205.github.io/gaosheng-promo/articles/first-use-guide.html)：本文按使用顺序梳理新手从官方下载登录、搜索或粘贴商品、跳转下单、确认收货结算到考虑分享的完整步骤，以及容易忽略的细节。
 - [高省邀请码208888怎么填？注册流程与常见问题（2026）](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-guide.html)：高省邀请码208888怎么填：官方应用商店下载高省APP，用本人手机号注册，在注册页邀请码栏填写208888，提交前逐位核对。本文附完整注册流程、新人权益与填错处理说明。
 

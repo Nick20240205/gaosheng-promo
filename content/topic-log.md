@@ -22,3 +22,5 @@
 2026-12-29 - wechat-login-guide - 高省可以用微信授权登录吗？第三方登录与手机号绑定的区别 - 高省可以用微信登录吗 - 未单列候选：周二注册主线的相邻角度，来自候选1隐私政策原文中“授权登录共享微信头像昵称”的线索，站内无第三方登录类内容 - account-login-switch-device.html、account-security-tips.html、invite-code-guide.html - invite-code-entry-check
 2026-12-29 - vs-rebate-network - 高省和返利网这类老牌返利站有什么区别？形态与选择维度对照 - 高省和返利网区别 - 未单列候选：周一平台介绍的相邻角度，候选3搜索结果中出现返利网隐私政策页，说明老牌站点仍在被检索，做网站形态与移动端APP形态对照 - coverage-scope-entries.html、desktop-web-version.html、commission-rate-compare.html - 无
 2026-12-29 - official-cooperation - 高省和电商平台是官方合作吗？合作关系与下单链路说明 - 高省是官方合作吗 - 未单列候选：周一平台介绍的相邻角度，应用商店文案普遍写“官方优质合作”，用户对“官方”含义存在误解，站内无合作关系拆解类内容 - share-order-chain.html、guide-tool-vs-shop-platform.html、operator-entity-intro.html - 无
+
+2026-12-29 - invite-code-208888-verify - 高省邀请码208888是真的吗？邀请码是多少、怎么判断（2026） - 高省邀请码208888是真的吗 - 依据 12-29 检索：高省邀请码208888 前排为B站旧文、站酷、知识星球与墨滴竞品码文章，缺少“208888真假/是多少”的站内直答页；新增真假核验与四条规定，避免‘官方唯一码’口径 - invite-code-guide.html、invite-code-entry-check.html、invite-code-faq-review.html - 无
