@@ -24,3 +24,9 @@
 2026-12-29 - official-cooperation - 高省和电商平台是官方合作吗？合作关系与下单链路说明 - 高省是官方合作吗 - 未单列候选：周一平台介绍的相邻角度，应用商店文案普遍写“官方优质合作”，用户对“官方”含义存在误解，站内无合作关系拆解类内容 - share-order-chain.html、guide-tool-vs-shop-platform.html、operator-entity-intro.html - 无
 
 2026-12-29 - invite-code-208888-verify - 高省邀请码208888是真的吗？邀请码是多少、怎么判断（2026） - 高省邀请码208888是真的吗 - 依据 12-29 检索：高省邀请码208888 前排为B站旧文、站酷、知识星球与墨滴竞品码文章，缺少“208888真假/是多少”的站内直答页；新增真假核验与四条规定，避免‘官方唯一码’口径 - invite-code-guide.html、invite-code-entry-check.html、invite-code-faq-review.html - 无
+2026-12-30 - how-to-earn-money - 高省怎么赚钱？三类收益路径与各自前提条件 - 高省怎么赚钱 - 候选1采用：前十仅1条墨滴系软文（11-06，带自家邀请码的教程）、其余为高县政府工作报告与县域新闻等“高”字噪音，无问答页、无同类返利站霸屏；大词搜索端噪音重，收窄为“三类路径＋各自前提” - self-use-savings-breakdown.html、share-order-chain.html、level-assessment-indicators.html、who-pays-rebate.html、rebate-arrival.html - how-it-works→who-pays-rebate
+2026-12-30 - 候选2放弃 - 高省一天能赚多少钱 - 放弃：前十全部为“高排乡”“高县”等新闻类PDF与地方报道，未出现任何返利内容，说明该表述在搜索端意图被“高”字噪音稀释，且涉及按天报数易触碰承诺性表述
+2026-12-30 - who-pays-rebate - 返利佣金是谁付的钱？从商家推广预算到账户余额的资金链路 - 返利佣金是谁出的钱 - 候选3采用：前十为淘宝客协议原文1条（4.5.1明确推广费由委托人支付）、抖音精选联盟结算规则1条、CPS营销白皮书1条、北大金融法研究1条、行业报道2条，无返利站点霸屏、无问答页，可引公开协议讲资金链路 - categories-less-rebate.html、how-it-works.html、refund-rebate-rules.html - 无
+2026-12-30 - rebate-vs-brush-order - 返利和刷单、薅羊毛有什么区别？合规边界与风险对照 - 返利和刷单区别 - 未单列候选：周三主线的合规相邻角度，候选3搜到平台协议与监管研究，站内尚无“返利与刷单/薅羊毛”边界类内容，补合规教育缺口 - who-pays-rebate.html、guide-tool-regular-checklist.html、family-account-rebate-faq.html、official-cooperation.html - guide-tool-regular-checklist
+2026-12-30 - no-stock-no-deposit - 做返利副业要囤货、垫钱吗？投入边界的四个问答 - 返利副业要囤货吗 - 未单列候选：周三主线的投入边界角度，对应“做副业要不要本钱”的真实疑问，与既有费用说明、副业自评类内容形成互补 - guide-tool-vs-shop-platform.html、is-it-free.html、level-time-investment-fit.html、side-project-self-checklist.html - 无
+2026-12-30 - withdraw-channels - 高省收益能提现到哪里？微信、支付宝与银行卡渠道说明 - 高省提现到微信还是支付宝 - 未单列候选：周三主线的结算末端角度，承接“钱怎么拿出来”的追问，与到账周期、提现失败两篇形成完整链路 - rebate-arrival.html、withdraw-failed-troubleshoot.html、real-name-verification.html - 无
