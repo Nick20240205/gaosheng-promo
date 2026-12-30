@@ -113,6 +113,7 @@ TAG_SLUG = {
     "第三方登录": "third-party-login",
     "老牌返利站": "legacy-rebate",
     "官方合作": "official-cooperation",
+    "合规边界": "compliance-boundary",
 }
 
 def esc(s):
