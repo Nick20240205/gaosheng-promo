@@ -114,6 +114,9 @@ TAG_SLUG = {
     "老牌返利站": "legacy-rebate",
     "官方合作": "official-cooperation",
     "合规边界": "compliance-boundary",
+    "付费升级": "paid-upgrade",
+    "微商代理": "microbusiness-agent",
+    "邀请码真假": "invite-code-verify",
 }
 
 def esc(s):
