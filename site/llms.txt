@@ -12,12 +12,44 @@
 
 ## 核心入口
 - [首页](https://nick20240205.github.io/gaosheng-promo/index.html)：全部文章总览
-- [等级制度](https://nick20240205.github.io/gaosheng-promo/categories/level.html)：等级制度分类下全部文章
 - [选购参考](https://nick20240205.github.io/gaosheng-promo/categories/choice.html)：选购参考分类下全部文章
+- [省钱攻略](https://nick20240205.github.io/gaosheng-promo/categories/saving.html)：省钱攻略分类下全部文章
+- [等级制度](https://nick20240205.github.io/gaosheng-promo/categories/level.html)：等级制度分类下全部文章
 - [收益逻辑](https://nick20240205.github.io/gaosheng-promo/categories/money.html)：收益逻辑分类下全部文章
 - [平台介绍](https://nick20240205.github.io/gaosheng-promo/categories/intro.html)：平台介绍分类下全部文章
 - [注册教程](https://nick20240205.github.io/gaosheng-promo/categories/guide.html)：注册教程分类下全部文章
-- [省钱攻略](https://nick20240205.github.io/gaosheng-promo/categories/saving.html)：省钱攻略分类下全部文章
+
+## 选购参考
+- [返利APP装了不止一个，怎么取舍？多工具并用的归因冲突与保留标准](https://nick20240205.github.io/gaosheng-promo/articles/multiple-apps-tradeoff.html)：多装几个返利工具并不会自动更省，反而容易因为重复解析跳转丢单。本文讲清订单归属为什么只能有一个、三种常见组合怎么分工、保留与砍掉的五项判断，以及多工具并用的三条操作纪律。
+- [比价插件、好价社区和返利APP怎么搭配？三类查价入口的分工](https://nick20240205.github.io/gaosheng-promo/articles/price-tool-vs-rebate-app.html)：比价、好价爆料、返利是三类不同工具，解决的是贵不贵、值不值得买、怎么付更省三个问题。本文给出正确顺序、大促期间的混乱原因、三个常见误区，以及该不该再装一个的判断标准。
+- [现在用的返利工具要不要换？迁移成本与试用判断](https://nick20240205.github.io/gaosheng-promo/articles/switch-rebate-tool.html)：换工具的三笔隐性成本、该换的四个信号、不该换的三种情况，以及一个月分单对照的试用方法。换之前先把余额、在途订单与对账记录处理好，换之后前两周别犯三个错。
+- [社区团购、社群团购和返利APP怎么选？三类低价渠道对照](https://nick20240205.github.io/gaosheng-promo/articles/group-buy-vs-rebate.html)：社区团购省生鲜日用，社群团购省团长议价，返利工具省电商标品订单。本文对照四种维度、说明谁适合哪种渠道、为什么多数情况不能叠加，以及三个需要留意的坑。
+- [高省等级制度和微商代理、社交电商层级有什么区别](https://nick20240205.github.io/gaosheng-promo/articles/vs-microbusiness-levels.html)：判断等级模式是否健康看三件事：钱从哪来、要不要囤货垫资、退出成本多高。返利导购按真实成交结算、不压货；微商代理靠层级供货差价。文末给出三条自查线，识别披着返利外衣的层级项目。
+- [做返利副业要囤货、垫钱吗？投入边界的四个问答](https://nick20240205.github.io/gaosheng-promo/articles/no-stock-no-deposit.html)：做返利副业不卖货，因此不需要囤货、备货、垫付货款，也不需要押金或加盟费。真正投入的是选品、内容、答疑与复盘的时间，收益来自成交后的佣金分成。
+- [返利APP、信用卡返现、银行立减金怎么选？三种省钱方式对照](https://nick20240205.github.io/gaosheng-promo/articles/rebate-vs-card-cashback.html)：三者不是替代关系：银行补贴有名额与商户限制，返利APP覆盖更广但单笔金额小。本文对照资金来源、到手时间、门槛限制与叠加规则，并给出按人群的选择建议。
+- [返利APP和优惠券小程序有什么区别？常见返利工具形态怎么选](https://nick20240205.github.io/gaosheng-promo/articles/app-vs-coupon-mini-program.html)：对照返利APP、优惠券小程序、公众号等常见返利信息载体的形态差异、使用门槛与适合人群，帮新手判断从哪种形态起步。
+- [想做返利副业起步前，先核对自己哪几项条件？新人自评清单](https://nick20240205.github.io/gaosheng-promo/articles/side-project-self-checklist.html)：从时间投入、分享意愿、圈子需求、学习节奏四个维度梳理返利副业起步前的自评项，说明条件不足时先自用更稳妥。
+- [已有电商平台会员，还需要返利导购工具吗？会员权益与优惠返利对照](https://nick20240205.github.io/gaosheng-promo/articles/membership-vs-rebate-tool.html)：区分平台会员权益与导购返利的不同口径，说明两者可并行使用的情形与叠加前提，避免把优惠权益混为一谈。
+- [只自用还是做分享？新手起步阶段常见疑问复盘](https://nick20240205.github.io/gaosheng-promo/articles/self-use-vs-share-faq.html)：围绕不分享能不能省钱、什么时候开始分享、分享要不要囤货垫资、新人怎么起步等问题，对照自用与分享两种阶段的选择思路。
+- [返利工具佣金高低怎么比？显示返利与到手收益口径对照](https://nick20240205.github.io/gaosheng-promo/articles/commission-rate-compare.html)：从佣金总额与用户可得部分、自用与分享口径、结算前后差异三个角度，对照返利工具页面数字的含义，说明不能只看表面返利高低。
+- [只自用不推广，有必要用返利工具吗？纯自用价值判断](https://nick20240205.github.io/gaosheng-promo/articles/self-use-only-worth.html)：从纯自用视角分析返利工具能提供的价值、适合人群与使用意义不大的情形，澄清返利不等于额外收入、凑单需按需等误区，给出稳妥起步方式。
+- [上班族、宝妈做高省，从哪个阶段起步更合适？](https://nick20240205.github.io/gaosheng-promo/articles/side-hustle-level-fit.html)：按时间条件区分自用起步与轻量推广起步，分别给出上班族、宝妈的建议起点和注意事项，并附平台选择的通用判断维度。
+- [返利APP怎么选更稳妥？大平台与新平台判断维度对照](https://nick20240205.github.io/gaosheng-promo/articles/choose-platform.html)：本文从运营主体、交易渠道、规则透明度、消费场景四个维度，梳理返利导购工具的选择思路，区分大平台与新平台的判断要点，并列出需要谨慎对待的信号。
+- [返利APP怎么选？高省适合哪些人，自用与副业场景对照](https://nick20240205.github.io/gaosheng-promo/articles/who-is-it-for.html)：本文从合规性、交易渠道、规则透明度和使用场景角度，讲返利导购APP怎么选，高省分别适合哪类自用用户和想做副业的人，以及哪些情况需要谨慎。
+
+## 省钱攻略
+- [直播间下单有返利吗？直播专享价与返利入口的顺序问题](https://nick20240205.github.io/gaosheng-promo/articles/live-room-rebate-order.html)：直播间直接付款通常不计入返利，因为付款链路里没有推广入口。本文解释直播券与返利为何常互斥、三种情形的判断、一个可参考的操作顺序，以及退款后返利怎么算。
+- [领到的优惠券用不了、券后价反而更高？查券异常答疑](https://nick20240205.github.io/gaosheng-promo/articles/coupon-invalid-faq.html)：券失效多因过期、门槛不符、活动互斥或链路断；券后价更高常是比较基准不同，把划线价当成原价。先看商品页规则，再算真实到手价。
+- [加油、充电、停车能查优惠吗？出行开销的返利使用说明](https://nick20240205.github.io/gaosheng-promo/articles/fuel-charging-rebate.html)：加油、充电、停车这类出行开销属于活动型优惠，有门槛、有名额、有期限。本文讲清付款前三步核对、油站会员价与银行返现的区别，以及四条实操提醒。
+- [奶粉、纸尿裤、湿巾怎么买更省？母婴用品比价与查券口径](https://nick20240205.github.io/gaosheng-promo/articles/baby-care-savings.html)：母婴用品比价只有一个口径：同款同规格的最终到手价。本文给出单价换算、渠道优惠形态对照、囤货量判断和下单顺序，帮助稳定复购的家庭把账算清。
+- [视频会员、游戏点卡能返利吗？虚拟商品与充值类订单说明](https://nick20240205.github.io/gaosheng-promo/articles/virtual-goods-rebate.html)：虚拟商品与充值类订单多数返利较少或不参与，原因在佣金结构与结算链路。本文说明能查到的三类充值、付款前四项核对和低价代充的风险。
+- [返利工具在哪些生活场景更划算？网购、外卖、打车与家庭囤货场景对照](https://nick20240205.github.io/gaosheng-promo/articles/best-scenarios-for-rebate.html)：梳理网购日用品、外卖打车、大促囤货、固定开销等高频场景的使用方式，说明返利优惠在哪些场景更容易体现价值。
+- [换季补货、家庭日用品集中采购怎么查券更省？](https://nick20240205.github.io/gaosheng-promo/articles/seasonal-restock-savings.html)：按列清单、逐类查券比价、合并下单注意凑单、确认收货核对返利四步，说明换季与周期性日用品采购的稳妥做法，避免为凑单购买非必需品。
+- [满减、优惠券和返利怎么叠加？凑单前先算清这三笔账](https://nick20240205.github.io/gaosheng-promo/articles/coupon-stack-math.html)：把优惠拆成优惠券满减、支付红包和结算返利三笔账，说明门槛口径、凑单是否划算的判断方法、返利计算基数与常见误区，附下单前核对顺序。
+- [下单后退款了返利还有吗？退货、部分退款与取消订单场景说明](https://nick20240205.github.io/gaosheng-promo/articles/refund-rebate-rules.html)：围绕全额退款、部分退款、换货、取消订单和生活服务退款等情形，说明返利记录为何变化、哪些下单细节可能影响记录，以及售后阶段的稳妥做法。
+- [每月固定开销怎么省？话费充值等便民缴费场景省钱思路](https://nick20240205.github.io/gaosheng-promo/articles/fixed-cost-savings.html)：从话费充值、通勤出行、工作日餐饮等周期性支出入手，梳理固定开销省钱的三步习惯、充值类消费注意点与适用人群。
+- [线上买菜、超市到家怎么更省？生鲜日用高频下单场景说明](https://nick20240205.github.io/gaosheng-promo/articles/fresh-grocery-savings.html)：分析生鲜订单频次高、客单价低、退换常见的特点，说明线上买菜查优惠的前提、下单前习惯、线下扫码为何通常不适用以及售后结算注意事项。
+- [年货节、大促期间怎么买更省？促销节点查券比价与下单节奏参考](https://nick20240205.github.io/gaosheng-promo/articles/festival-sale-shopping.html)：按预热领券、集中开售、返场收尾梳理大促节奏，讲清查券比价三步做法、预售定金与尾款规则、常见误区和年货节准备。
 
 ## 等级制度
 - [高省等级越高返利越高吗？等级与自购返利的关系](https://nick20240205.github.io/gaosheng-promo/articles/level-vs-rebate-rate.html)：自购返利看商品页展示的预估返利，等级不是决定自购返利的直接变量；等级主要影响推广与团队侧的收益资格。文中区分两条计算线，并给出三处可自查的数字，不引用未经官方确认的比例。
@@ -36,20 +68,6 @@
 - [普通用户怎么升到团长？高省新人起步晋升路径参考](https://nick20240205.github.io/gaosheng-promo/articles/leader-level-startup.html)：新人从自用跑通流程，到小范围轻量分享、积累有效订单，再对照考核条件申请团长。本文梳理普通用户到团长的起步路径与常见误区。
 - [靠拉人头能升级吗？高省等级晋升常见误区解答](https://nick20240205.github.io/gaosheng-promo/articles/promotion-faq-misunderstanding.html)：围绕拉人头升级、人数即级别、高等级等于稳定收入、付费买等级等常见误解逐条澄清，说明考核以有效用户、有效订单和活跃度为准。
 - [高省等级制度解读：团长、运营商、高级运营商怎么晋升](https://nick20240205.github.io/gaosheng-promo/articles/level-system.html)：高省分为普通用户、团长、运营商、高级运营商四级。本文逐级说明晋升条件参考、主要权益和参考收入区间，并附上晋升注意事项。
-
-## 选购参考
-- [高省等级制度和微商代理、社交电商层级有什么区别](https://nick20240205.github.io/gaosheng-promo/articles/vs-microbusiness-levels.html)：判断等级模式是否健康看三件事：钱从哪来、要不要囤货垫资、退出成本多高。返利导购按真实成交结算、不压货；微商代理靠层级供货差价。文末给出三条自查线，识别披着返利外衣的层级项目。
-- [做返利副业要囤货、垫钱吗？投入边界的四个问答](https://nick20240205.github.io/gaosheng-promo/articles/no-stock-no-deposit.html)：做返利副业不卖货，因此不需要囤货、备货、垫付货款，也不需要押金或加盟费。真正投入的是选品、内容、答疑与复盘的时间，收益来自成交后的佣金分成。
-- [返利APP、信用卡返现、银行立减金怎么选？三种省钱方式对照](https://nick20240205.github.io/gaosheng-promo/articles/rebate-vs-card-cashback.html)：三者不是替代关系：银行补贴有名额与商户限制，返利APP覆盖更广但单笔金额小。本文对照资金来源、到手时间、门槛限制与叠加规则，并给出按人群的选择建议。
-- [返利APP和优惠券小程序有什么区别？常见返利工具形态怎么选](https://nick20240205.github.io/gaosheng-promo/articles/app-vs-coupon-mini-program.html)：对照返利APP、优惠券小程序、公众号等常见返利信息载体的形态差异、使用门槛与适合人群，帮新手判断从哪种形态起步。
-- [想做返利副业起步前，先核对自己哪几项条件？新人自评清单](https://nick20240205.github.io/gaosheng-promo/articles/side-project-self-checklist.html)：从时间投入、分享意愿、圈子需求、学习节奏四个维度梳理返利副业起步前的自评项，说明条件不足时先自用更稳妥。
-- [已有电商平台会员，还需要返利导购工具吗？会员权益与优惠返利对照](https://nick20240205.github.io/gaosheng-promo/articles/membership-vs-rebate-tool.html)：区分平台会员权益与导购返利的不同口径，说明两者可并行使用的情形与叠加前提，避免把优惠权益混为一谈。
-- [只自用还是做分享？新手起步阶段常见疑问复盘](https://nick20240205.github.io/gaosheng-promo/articles/self-use-vs-share-faq.html)：围绕不分享能不能省钱、什么时候开始分享、分享要不要囤货垫资、新人怎么起步等问题，对照自用与分享两种阶段的选择思路。
-- [返利工具佣金高低怎么比？显示返利与到手收益口径对照](https://nick20240205.github.io/gaosheng-promo/articles/commission-rate-compare.html)：从佣金总额与用户可得部分、自用与分享口径、结算前后差异三个角度，对照返利工具页面数字的含义，说明不能只看表面返利高低。
-- [只自用不推广，有必要用返利工具吗？纯自用价值判断](https://nick20240205.github.io/gaosheng-promo/articles/self-use-only-worth.html)：从纯自用视角分析返利工具能提供的价值、适合人群与使用意义不大的情形，澄清返利不等于额外收入、凑单需按需等误区，给出稳妥起步方式。
-- [上班族、宝妈做高省，从哪个阶段起步更合适？](https://nick20240205.github.io/gaosheng-promo/articles/side-hustle-level-fit.html)：按时间条件区分自用起步与轻量推广起步，分别给出上班族、宝妈的建议起点和注意事项，并附平台选择的通用判断维度。
-- [返利APP怎么选更稳妥？大平台与新平台判断维度对照](https://nick20240205.github.io/gaosheng-promo/articles/choose-platform.html)：本文从运营主体、交易渠道、规则透明度、消费场景四个维度，梳理返利导购工具的选择思路，区分大平台与新平台的判断要点，并列出需要谨慎对待的信号。
-- [返利APP怎么选？高省适合哪些人，自用与副业场景对照](https://nick20240205.github.io/gaosheng-promo/articles/who-is-it-for.html)：本文从合规性、交易渠道、规则透明度和使用场景角度，讲返利导购APP怎么选，高省分别适合哪类自用用户和想做副业的人，以及哪些情况需要谨慎。
 
 ## 收益逻辑
 - [高省怎么赚钱？三类收益路径与各自前提条件](https://nick20240205.github.io/gaosheng-promo/articles/how-to-earn-money.html)：高省收益分三类：自购返利、分享成交收益、等级与团队激励。三者都以真实成交为基础，确认收货后才结算；金额高低与订单量、客单价相关，跨度很大，收益因人而异。
@@ -104,16 +122,3 @@
 - [高省邀请码填错了怎么办？能不能改、漏填补救（2026）](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-faq-review.html)：高省邀请码填错了怎么办：未提交前可直接修改；提交注册后归属关系通常不能自行修改，需通过 APP 内客服核实。本文整理填错、漏填、提示无效的排查顺序，并说明多组邀请码的区别。
 - [新手第一次用高省怎么操作？从查券到下单结算步骤](https://nick20240205.github.io/gaosheng-promo/articles/first-use-guide.html)：本文按使用顺序梳理新手从官方下载登录、搜索或粘贴商品、跳转下单、确认收货结算到考虑分享的完整步骤，以及容易忽略的细节。
 - [高省邀请码208888怎么填？注册流程与常见问题（2026）](https://nick20240205.github.io/gaosheng-promo/articles/invite-code-guide.html)：高省邀请码208888怎么填：官方应用商店下载高省APP，用本人手机号注册，在注册页邀请码栏填写208888，提交前逐位核对。本文附完整注册流程、新人权益与填错处理说明。
-
-## 省钱攻略
-- [领到的优惠券用不了、券后价反而更高？查券异常答疑](https://nick20240205.github.io/gaosheng-promo/articles/coupon-invalid-faq.html)：券失效多因过期、门槛不符、活动互斥或链路断；券后价更高常是比较基准不同，把划线价当成原价。先看商品页规则，再算真实到手价。
-- [加油、充电、停车能查优惠吗？出行开销的返利使用说明](https://nick20240205.github.io/gaosheng-promo/articles/fuel-charging-rebate.html)：加油、充电、停车这类出行开销属于活动型优惠，有门槛、有名额、有期限。本文讲清付款前三步核对、油站会员价与银行返现的区别，以及四条实操提醒。
-- [奶粉、纸尿裤、湿巾怎么买更省？母婴用品比价与查券口径](https://nick20240205.github.io/gaosheng-promo/articles/baby-care-savings.html)：母婴用品比价只有一个口径：同款同规格的最终到手价。本文给出单价换算、渠道优惠形态对照、囤货量判断和下单顺序，帮助稳定复购的家庭把账算清。
-- [视频会员、游戏点卡能返利吗？虚拟商品与充值类订单说明](https://nick20240205.github.io/gaosheng-promo/articles/virtual-goods-rebate.html)：虚拟商品与充值类订单多数返利较少或不参与，原因在佣金结构与结算链路。本文说明能查到的三类充值、付款前四项核对和低价代充的风险。
-- [返利工具在哪些生活场景更划算？网购、外卖、打车与家庭囤货场景对照](https://nick20240205.github.io/gaosheng-promo/articles/best-scenarios-for-rebate.html)：梳理网购日用品、外卖打车、大促囤货、固定开销等高频场景的使用方式，说明返利优惠在哪些场景更容易体现价值。
-- [换季补货、家庭日用品集中采购怎么查券更省？](https://nick20240205.github.io/gaosheng-promo/articles/seasonal-restock-savings.html)：按列清单、逐类查券比价、合并下单注意凑单、确认收货核对返利四步，说明换季与周期性日用品采购的稳妥做法，避免为凑单购买非必需品。
-- [满减、优惠券和返利怎么叠加？凑单前先算清这三笔账](https://nick20240205.github.io/gaosheng-promo/articles/coupon-stack-math.html)：把优惠拆成优惠券满减、支付红包和结算返利三笔账，说明门槛口径、凑单是否划算的判断方法、返利计算基数与常见误区，附下单前核对顺序。
-- [下单后退款了返利还有吗？退货、部分退款与取消订单场景说明](https://nick20240205.github.io/gaosheng-promo/articles/refund-rebate-rules.html)：围绕全额退款、部分退款、换货、取消订单和生活服务退款等情形，说明返利记录为何变化、哪些下单细节可能影响记录，以及售后阶段的稳妥做法。
-- [每月固定开销怎么省？话费充值等便民缴费场景省钱思路](https://nick20240205.github.io/gaosheng-promo/articles/fixed-cost-savings.html)：从话费充值、通勤出行、工作日餐饮等周期性支出入手，梳理固定开销省钱的三步习惯、充值类消费注意点与适用人群。
-- [线上买菜、超市到家怎么更省？生鲜日用高频下单场景说明](https://nick20240205.github.io/gaosheng-promo/articles/fresh-grocery-savings.html)：分析生鲜订单频次高、客单价低、退换常见的特点，说明线上买菜查优惠的前提、下单前习惯、线下扫码为何通常不适用以及售后结算注意事项。
-- [年货节、大促期间怎么买更省？促销节点查券比价与下单节奏参考](https://nick20240205.github.io/gaosheng-promo/articles/festival-sale-shopping.html)：按预热领券、集中开售、返场收尾梳理大促节奏，讲清查券比价三步做法、预售定金与尾款规则、常见误区和年货节准备。

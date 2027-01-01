@@ -117,6 +117,10 @@ TAG_SLUG = {
     "付费升级": "paid-upgrade",
     "微商代理": "microbusiness-agent",
     "邀请码真假": "invite-code-verify",
+    "比价工具": "price-compare-tool",
+    "直播购物": "live-shopping",
+    "工具迁移": "tool-switch",
+    "社区团购": "group-buy",
 }
 
 def esc(s):
