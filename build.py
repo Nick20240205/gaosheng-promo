@@ -121,6 +121,11 @@ TAG_SLUG = {
     "直播购物": "live-shopping",
     "工具迁移": "tool-switch",
     "社区团购": "group-buy",
+    "家居家电": "home-appliance",
+    "宠物用品": "pet-supplies",
+    "团购券": "group-buy-coupon",
+    "美妆护肤": "beauty-care",
+    "汽车养护": "car-care",
 }
 
 def esc(s):
